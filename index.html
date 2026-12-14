@@ -122,6 +122,11 @@
             color: white;
         }
 
+        .secondary:hover {
+            border-color: white;
+            background: rgba(255,255,255,0.08);
+        }
+
         /* GENERAL */
 
         section {
@@ -153,6 +158,10 @@
             margin-bottom: 15px;
         }
 
+        .about-box p:last-child {
+            margin-bottom: 0;
+        }
+
         /* PROJECTS */
 
         .projects {
@@ -167,6 +176,8 @@
             overflow: hidden;
             box-shadow: 0 8px 30px rgba(0,0,0,0.06);
             transition: transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            flex-direction: column;
         }
 
         .project:hover {
@@ -186,6 +197,9 @@
 
         .project-content {
             padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
         }
 
         .project h3 {
@@ -197,6 +211,7 @@
             color: #555;
             font-size: 14px;
             margin-bottom: 15px;
+            flex-grow: 1;
         }
 
         .tags {
@@ -210,7 +225,7 @@
             padding: 5px 9px;
             border-radius: 5px;
             font-size: 12px;
-            margin: 3px;
+            margin: 3px 3px 3px 0;
         }
 
         .project-links a {
@@ -219,6 +234,10 @@
             font-weight: bold;
             font-size: 14px;
             margin-right: 15px;
+        }
+
+        .project-links a:hover {
+            text-decoration: underline;
         }
 
         /* SKILLS */
@@ -335,7 +354,7 @@
     <div class="hero-content">
 
         <div class="hero-tag">
-            Data • Machine Learning • R • Shiny
+            Data Analysis • R • Python • Machine Learning • Shiny
         </div>
 
         <h1>
@@ -343,8 +362,8 @@
         </h1>
 
         <p>
-            I build practical data analysis, machine-learning and
-            interactive dashboard solutions for real-world problems.
+            I turn raw operational and sales data into clear insights,
+            forecasting models, and interactive dashboards that support better business decisions.
         </p>
 
         <div class="hero-buttons">
@@ -354,7 +373,13 @@
             </a>
 
             <a class="button secondary"
-               href="https://github.com/bobbycee22"
+               href="Adeleke_Christopher_CV.pdf"
+               target="_blank">
+                Download CV
+            </a>
+
+            <a class="button secondary"
+               href="https://github.com"
                target="_blank">
                 GitHub
             </a>
@@ -379,21 +404,20 @@
     <div class="about-box">
 
         <p>
-            I am an Information Technology graduate interested in
-            data analysis, machine learning, forecasting and
-            building practical technology solutions.
+            I am an Information Technology graduate (FUTMINNA) specializing in data analysis,
+            time-series forecasting, and interactive dashboard development.
         </p>
 
         <p>
-            My work focuses on using data to understand problems,
-            discover patterns and develop tools that can support
-            better business decisions.
+            My work spans the complete analytics lifecycle—from data cleaning and exploratory analysis
+            to building predictive models and deploying REST APIs or web applications that help
+            non-technical teams make faster, evidence-based decisions.
         </p>
 
         <p>
-            I particularly enjoy working with R, data visualization,
-            machine learning and interactive applications using
-            R Shiny.
+            I work primarily with <strong>R (tidyverse, Shiny, Plumber)</strong> and <strong>Excel</strong>,
+            and I am actively expanding my workflow with <strong>Python (pandas)</strong> and <strong>SQL</strong>.
+            I am available for remote data analyst roles and contract projects.
         </p>
 
     </div>
@@ -408,44 +432,35 @@
     <h2 class="section-title">Featured Projects</h2>
 
     <p class="section-subtitle">
-        A selection of data and machine-learning projects I've built.
+        A selection of data analysis, forecasting, and dashboard solutions I've built.
     </p>
-
 
     <div class="projects">
 
-
-        <!-- GREEN TEA -->
-
+        <!-- PROJECT 1 -->
         <div class="project">
-
-            <div class="project-image">
-                🌱
-            </div>
-
+            <div class="project-image">📈</div>
             <div class="project-content">
-
-                <h3>GreenTea Dashboard</h3>
-
+                <h3>BusinessPulse Retail Sales Analysis</h3>
                 <p>
-                    An interactive data dashboard built with R Shiny
-                    for exploring, analyzing and visualizing data.
+                    End-to-end exploratory data analysis (2022–2025) of 38,000+ retail transactions across five Nigerian cities, uncovering inflation-driven growth, holiday surges, and inventory stockout risks.
                 </p>
 
                 <div class="tags">
                     <span class="tag">R</span>
-                    <span class="tag">Shiny</span>
-                    <span class="tag">Data Visualization</span>
+                    <span class="tag">tidyverse</span>
+                    <span class="tag">R Markdown</span>
+                    <span class="tag">Plotly</span>
                 </div>
 
                 <div class="project-links">
 
-                    <a href="https://bobbycee.shinyapps.io/GreenTea/"
+                    <a href="businesspulse-report.html"
                        target="_blank">
-                        Live Demo →
+                        Live Report →
                     </a>
 
-                    <a href="https://github.com/bobbycee22"
+                    <a href="https://github.com"
                        target="_blank">
                         GitHub →
                     </a>
@@ -467,18 +482,16 @@
 
             <div class="project-content">
 
-                <h3>Retail Sales Forecasting</h3>
+                <h3>Retail Sales Forecasting &amp; Restocking App</h3>
 
                 <p>
-                    A predictive analytics project focused on
-                    forecasting retail sales using historical
-                    sales information and relevant business factors.
+                    Predictive analytics workflow benchmarking ARIMAX, Prophet, and Random Forest models on weekly retail data to forecast demand and guide inventory restocking decisions.
                 </p>
 
                 <div class="tags">
                     <span class="tag">R</span>
-                    <span class="tag">Machine Learning</span>
-                    <span class="tag">Forecasting</span>
+                    <span class="tag">Time-Series</span>
+                    <span class="tag">Random Forest</span>
                     <span class="tag">Shiny</span>
                 </div>
 
@@ -499,30 +512,49 @@
             </div>
 
         </div>
-        
-                <!-- PROJECT 3: BUSINESSPULSE RETAIL ANALYSIS -->
+
+
+        <!-- GREEN TEA -->
+
         <div class="project">
+
             <div class="project-image">
-                📈
+                🌱
             </div>
+
             <div class="project-content">
-                <h3>BusinessPulse Retail Sales Analysis</h3>
+
+                <h3>GreenTea Interactive Dashboard</h3>
+
                 <p>
-                    End-to-end exploratory data analysis (2022–2025) of 38,000 retail transactions across five Nigerian cities, uncovering inflation-driven growth, holiday surges, and inventory stockout risks.
+                    Interactive R Shiny web application designed to streamline multi-dimensional data filtering, trend comparison, and automated visual reporting for stakeholders.
                 </p>
+
                 <div class="tags">
                     <span class="tag">R</span>
-                    <span class="tag">tidyverse</span>
-                    <span class="tag">R Markdown</span>
-                    <span class="tag">Plotly</span>
+                    <span class="tag">Shiny</span>
+                    <span class="tag">dplyr</span>
+                    <span class="tag">ggplot2</span>
                 </div>
+
                 <div class="project-links">
-                    <a href="businesspulse-report.html" target="_blank">Live Report →</a>
-                    <a href="https://github.com" target="_blank">GitHub →</a>
+
+                    <a href="https://bobbycee.shinyapps.io/GreenTea/"
+                       target="_blank">
+                        Live Demo →
+                    </a>
+
+                    <a href="https://github.com/bobbycee22"
+                       target="_blank">
+                        GitHub →
+                    </a>
+
                 </div>
+
             </div>
+
         </div>
-        
+
     </div>
 
 </section>
@@ -535,7 +567,7 @@
     <h2 class="section-title">Skills</h2>
 
     <p class="section-subtitle">
-        Tools and techniques I use to work with data.
+        Tools and techniques I use to turn raw data into decisions.
     </p>
 
 
@@ -543,10 +575,10 @@
 
         <div class="skill-box">
 
-            <h3>Data Analysis</h3>
+            <h3>Data Analysis &amp; Databases</h3>
 
             <p>
-                R, tidyverse, dplyr, ggplot2, Excel
+                R (tidyverse, dplyr, janitor), SQL (SQLite, Joins, CTEs), Python (pandas), Microsoft Excel
             </p>
 
         </div>
@@ -554,12 +586,10 @@
 
         <div class="skill-box">
 
-            <h3>Machine Learning</h3>
+            <h3>Machine Learning &amp; Forecasting</h3>
 
             <p>
-                Regression, Random Forest,
-                Time-Series Forecasting,
-                Model Evaluation
+                ARIMAX, Prophet, Random Forest, Linear Regression, Model Evaluation (RMSE, MAE, MAPE, R²)
             </p>
 
         </div>
@@ -567,11 +597,10 @@
 
         <div class="skill-box">
 
-            <h3>Data Applications</h3>
+            <h3>Dashboards &amp; Deployment</h3>
 
             <p>
-                R Shiny, Interactive Dashboards,
-                Data Visualization
+                R Shiny, Shinydashboard, ggplot2, Plotly, R Markdown, Plumber REST APIs
             </p>
 
         </div>
@@ -592,15 +621,29 @@
         </h2>
 
         <p>
-            Have a data problem, dashboard idea or
-            machine-learning project?
+            Looking for an entry-level Data Analyst or have a dashboard/forecasting project? Reach out directly or download my CV.
         </p>
 
-        <a class="button primary"
-           href="https://github.com/bobbycee22"
-           target="_blank">
-            Visit My GitHub
-        </a>
+        <div class="hero-buttons">
+
+            <a class="button primary"
+               href="mailto:christopherolumideadeleke@gmail.com">
+                Email Me
+            </a>
+
+            <a class="button secondary"
+               href="Adeleke_Christopher_CV.pdf"
+               download>
+                Download CV
+            </a>
+
+            <a class="button secondary"
+               href="https://github.com/bobbycee22"
+               target="_blank">
+                GitHub
+            </a>
+
+        </div>
 
     </div>
 
@@ -616,4 +659,4 @@
 </footer>
 
 </body>
-        </html>
+</html>
